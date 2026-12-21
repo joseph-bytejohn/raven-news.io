@@ -1,0 +1,39 @@
+[
+  {
+    "id": "lead",
+    "kicker": "Operations & Deployments",
+    "title": "3rd Infantry Division Completes Joint Border Exercise at Fort Valiant",
+    "date": "2026-12-20",
+    "category": "Operations",
+    "author": "Capt. M. Vance",
+    "paragraphs": [
+      "FORT VALIANT — More than 65 enlisted soldiers and non-commissioned officers participated in a two-hour defensive readiness drill across the northern sector of Fort Valiant this weekend, testing communications discipline and checkpoint response times.",
+      "Commanding officers confirmed that perimeter reinforcement times improved by nearly four minutes compared to last month's inspection, following updates to radio callout protocols and squad rally points.",
+      "All participating squad leaders are instructed to submit attendance logs to Battalion Headquarters no later than Sunday at 22:00 EST so service ribbons and promotion points can be credited."
+    ]
+  },
+  {
+    "id": "uniform",
+    "kicker": "Logistics & Policy",
+    "title": "DIR-089: Regulation Combat Uniform & Weapon Loadout Standardization",
+    "date": "2026-12-18",
+    "category": "Logistics",
+    "author": "Logistics Bureau",
+    "paragraphs": [
+      "Effective Monday, all enlisted personnel (E-1 through E-4) must wear the standard woodland fatigues available in the official Roblox group store during scheduled patrols and inspections.",
+      "Non-regulation accessories, oversized headwear, and unauthorized melee items are prohibited while on duty at main installations."
+    ]
+  },
+  {
+    "id": "treaty",
+    "kicker": "Foreign Affairs",
+    "title": "PAO-041: Mutual Defense & Joint Training Accord Signed with Allied Forces",
+    "date": "2026-12-12",
+    "category": "Diplomacy",
+    "author": "Public Affairs Office",
+    "paragraphs": [
+      "High Command representatives finalized a joint training agreement this week allowing scheduled weekend raid defense scrimmages and shared officer training seminars.",
+      "Further scheduling details will be posted on the front page ahead of next month's joint maneuvers."
+    ]
+  }
+]
